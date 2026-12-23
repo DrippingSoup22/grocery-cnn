@@ -4,6 +4,17 @@ A CNN built from zero and a fine-tuned ResNet-18 on the [Grocery Store Dataset](
 
 Everything is in `grocery_cnn.ipynb`.
 
+## Results
+
+Accuracy on the test set (2485 images, mean and standard deviation of 3 seeds):
+
+| Model | Parameters | Coarse labels | Fine labels |
+|---|---|---|---|
+| Custom CNN, trained from zero | 2.4 million | 85.2% ± 0.2 | 79.9% ± 2.8 |
+| ResNet-18, pretrained on ImageNet and fine-tuned | 11.3 million | 84.8% ± 1.8 | 78.4% ± 0.4 |
+
+The two are practically equal. The custom CNN started from 31% and 16% on the validation set and arrived at 81% and 73%, one change at a time; the notebook shows every step, also the ones that didn't help.
+
 ## Setup
 
 ```

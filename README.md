@@ -2,7 +2,7 @@
 
 A CNN built from zero and a fine-tuned ResNet-18 on the [Grocery Store Dataset](https://github.com/marcusklasson/GroceryStoreDataset), with 43 coarse and 81 fine labels. It started as my exam project (done on Kaggle, with a tight deadline); this version was improved and re-run with Claude's help: the same notebook and story, with the mistakes fixed, one change per step, 3 seeds per model, and the changes that bring no gain left out of the final networks.
 
-Everything is in `grocery_cnn.ipynb`.
+Everything is in [`grocery_cnn.ipynb`](grocery_cnn.ipynb): the code, the results of every step and the reasoning behind it.
 
 ## Results
 
@@ -35,3 +35,7 @@ Download the dataset and set `dataset_dir` at the top of the notebook to its `da
 - A new training gives slightly different numbers, because not all the GPU operations are deterministic.
 - `SMOKE=1` before the command runs everything on tiny data, only to check that the code works. Use it on a copy, because `--inplace` replaces the outputs.
 - The split is the official one (2640 train, 296 validation, 2485 test images). The test set is used only once, at the end.
+
+## Dataset
+
+M. Klasson, C. Zhang, H. Kjellström, [*A Hierarchical Grocery Store Image Dataset with Visual and Semantic Labels*](https://arxiv.org/abs/1901.00711), WACV 2019. The dataset is not included here.
